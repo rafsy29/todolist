@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToDo List - Ocean Theme</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+
+  <div class="ocean-top"></div>
+
+  <div class="container">
+    <h1>ToDo List</h1>
+
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="Tambahkan tugas..." autocomplete="off" />
+      <button type="submit">➕Add</button>
+    </form>
+
+    <ul id="todo-list"></ul>
+  </div>
+
+  
+  <div id="note-popup" class="popup">
+    <div class="popup-content">
+      <h3>Catatan Tugas</h3>
+      <textarea id="note-area"></textarea>
+
+      <div class="popup-buttons">
+        <button id="save-note">Save</button>
+        <button id="close-note">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="ocean-bottom"></div>
+
+  <script type="module" src="src/main.ts"></script>
+</body>
+</html>
